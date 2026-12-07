@@ -1,0 +1,3 @@
+# mtkclient 提供 Preloader USB/CDC 握手与 READ32/WRITE32 通信能力
+# 若本地已有 mtkclient 源码，可不通过 pip 安装，改用 --mtkclient-path 或 MTKCLIENT_PATH
+mtkclient
