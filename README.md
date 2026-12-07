@@ -1,5 +1,7 @@
 # preloader2bootloader
 
+简体中文 | [English](README_EN.md)
+
 > **定位说明**：这是一个在主线 Linux 移植过程中顺手写出来的**小玩具 / 个人救援小脚本**，不是面向所有机型的通用一键工具。适合喜欢折腾 MediaTek 底层、有一定救砖和看内核 DTS/LK 经验的开发者参考或二次改造。
 
 通过 MediaTek Preloader（USB CDC）直接读写芯片 TOPRGU 看门狗（WDT）寄存器并触发热复位，让设备重启后直接进入 **Fastboot / Bootloader** 模式的救援与调试工具。
