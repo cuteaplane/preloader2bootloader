@@ -15,7 +15,7 @@
 
 ## 适用场景
 
-在部分情况下，进入 Bootloader/Fastboot 的物理按键组合会失效（例如 `/misc` 分区被写入了 `boot-recovery` 等 BCB 标记，导致引导程序每次重启都强制跳向指定目标而忽略按键）。此时如果该重启目标本身已损坏（如 Recovery / Boot 镜像无法启动、内核早期硬挂或无限重启），设备就会卡死成“软砖”——常规按键进不去 Fastboot，系统又起不来。
+在部分情况下，进入 Bootloader/Fastboot 的物理按键组合会失效（例如 `/misc` 分区被写入了 `boot-recovery` 等 BCB 标记，导致引导程序每次重启都强制跳向指定目标而忽略按键）。此时如果该重启目标本身已损坏（如 Recovery / Boot 镜像无法启动、内核早期硬挂或无限重启），设备就会卡死成“软砖”——常规按键进不去 Fastboot，系统又起不来；同时，传统的 Preloader META `FASTBOOT` 握手在很多 OEM（尤其是 OPPO/OPLUS 等新机，例如本工具实测的 OPPO Pad Air5 / OPD2501）上也已被禁用，或无法压过 `/misc` BCB。
 
 本工具正是用来解这类软砖的：只要设备还能进入 Preloader（USB 枚举），就可以直接写 WDT 寄存器触发热复位进入 Fastboot，重新刷回正常镜像或清掉 `/misc` 标记。
 

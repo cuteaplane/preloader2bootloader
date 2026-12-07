@@ -15,7 +15,7 @@ A lightweight rescue and debugging utility that talks to the MediaTek Preloader 
 
 ## Use Case
 
-In some situations, hardware key combinations to enter Bootloader/Fastboot stop working — for example, when the `/misc` partition holds a BCB flag (such as `boot-recovery`) that makes the bootloader jump straight to a target mode and ignore volume keys. If that target is broken (e.g., damaged recovery/boot image, early kernel hang, or bootloop), the device becomes a **soft-brick**: key combos cannot reach Fastboot, and the system cannot boot.
+In some situations, hardware key combinations to enter Bootloader/Fastboot stop working — for example, when the `/misc` partition holds a BCB flag (such as `boot-recovery`) that makes the bootloader jump straight to a target mode and ignore volume keys. If that target is broken (e.g., damaged recovery/boot image, early kernel hang, or bootloop), the device becomes a **soft-brick**: key combos cannot reach Fastboot, and the system cannot boot. Meanwhile, the traditional Preloader META `FASTBOOT` handshake is disabled on many OEM devices (especially newer OPPO/OPLUS models such as the OPPO Pad Air5 / OPD2501 tested here) or fails to override `/misc` BCB.
 
 This script rescues that exact state: as long as the device can still enumerate in Preloader over USB, it writes the WDT non-reset register and triggers a warm reset into Fastboot so you can re-flash a known-good image or wipe `/misc`.
 
