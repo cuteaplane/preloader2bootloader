@@ -1,5 +1,9 @@
 # preloader2bootloader
 
+[![declauded](https://raw.githubusercontent.com/delip/declauded/main/declauded.svg)](https://github.com/delip/declauded)
+
+This repository prohibits Anthropic-operated agents and Anthropic-assisted contributions under its [AI agent policy](AGENTS.md).
+
 [简体中文](README.md) | English
 
 > **Disclaimer**: This is a **small toy / personal rescue script** written along the way during mainline Linux bring-up, **not** a universal one-click tool for every MediaTek device. It is intended as a reference or starting point for developers familiar with MediaTek internals, unbricking, and reading kernel DTS/LK code.
