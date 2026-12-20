@@ -1,5 +1,9 @@
 # preloader2bootloader
 
+[![declauded](https://raw.githubusercontent.com/delip/declauded/main/declauded.svg)](https://github.com/delip/declauded)
+
+本仓库限制 Anthropic 模型、智能体及相关贡献，详见 [AGENTS.md](AGENTS.md)。
+
 简体中文 | [English](README_EN.md)
 
 > **定位说明**：这是一个在主线 Linux 移植过程中顺手写出来的**小玩具 / 个人救援小脚本**，不是面向所有机型的通用一键工具。适合喜欢折腾 MediaTek 底层、有一定救砖和看内核 DTS/LK 经验的开发者参考或二次改造。
